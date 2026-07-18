@@ -11,4 +11,4 @@ env/
 .env
 
 # Optional: Ignore the data folder if the dataset is too big for GitHub (Github limits files to 100MB)
-data/
+#data/
