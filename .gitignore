@@ -1,0 +1,14 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Optional: Ignore the data folder if the dataset is too big for GitHub (Github limits files to 100MB)
+data/
